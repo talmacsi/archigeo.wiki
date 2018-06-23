@@ -82,6 +82,6 @@ De én kb. ezeket gondoltam volna az elkészülő mockupokhoz kommentelni.
 Egy dolog jutott még eszembe, amiről nem ejtettünk szót: jogi, szerzői jogi kérdések. Mert bár a világ a megosztásról szól (eklatáns példák: facebook, pinterest); de egy jogilag rosszul előkészített projekt akár a bukást is eredményezheti. 
 Például az épület tulajdonosa, adott esetben szükségessé váló, hozzájárulásának digitális beszerzésével kapcsolatos jogi és technikai kérdések… 
 
-2018. 06. 22.
+2018.06.22.
 
 sityu 
